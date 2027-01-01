@@ -1,102 +1,116 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
- <style>
+    <title>Engineering Fields</title>
+
     <style>
-        table {
-            
-            width: 750px;
-            text-align: center;
-            margin:auto;
+        body {
+            background-color: #eaf0f6;
+            font-family: Arial, sans-serif;
+            padding: 30px;
         }
 
-        th, td {
-
-            border: 2px solid black;
-            padding: 12px;
-            vertical-align: middle;
-            text-align: center;
+        ol {
+            background-color: #dce8f5;
+            color: #253858;
+            padding: 20px 20px 20px 45px;
+            border-radius: 10px;
         }
 
-        th {
-            background-color: lightgray;
+        ul {
+            background-color: #f4eafa;
+            color: #633b7d;
+            padding: 15px 20px 15px 40px;
+            margin: 12px 0;
+            border-radius: 8px;
         }
 
-        h2 {
-            text-align: center;
+        li {
+            margin: 10px 0;
+            font-size: 17px;
         }
 
+        body > ol > li {
+            font-size: 22px;
+            font-weight: bold;
+            color: #263d70;
+        }
 
-     
- </style>
+        body > ol > li > ul > li {
+            font-size: 18px;
+            font-weight: bold;
+            color: #65417c;
+        }
+
+        body > ol > li > ul > li > ol {
+            background-color: #ffffff;
+            color: #333333;
+            border-left: 4px solid #829bd1;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
 <body>
-    <table border="5">
-        <tr>
-            <td>Day/Period</td>
-            <td>I<br>9:00-10:00</td>
-            <td>II<br>10:00-11:00</td>
-            <td>III<br>12:00-01:00</td>
-            <td>LUNCH<br>01:00-02:00</td>
-            <td>IV<br>02:00-03:00</td>
-            <td>V<br>03:00-04:00</td>
-            <td>VI<br>04:00-05:00</td>
-            <td>VII<br>05:00-06:00</td>
-        </tr>
-        <tr>
-            <td>Monday</td>
-            <td>ENG</td>
-            <td>MATHS</td>
-            <td>CHEM</td>
 
-            <td rowspan="6">L<br>U<br>N<br>C<br>H<br></td>
-            <td colspan="3">LAB</td>
-            
-            <td>PHY</td>
-        </tr>
-        <tr>
-             <td>Tuesday</td>
-             <td colspan="3">LAB</td>
-             <td>ENG</td>
-             <td>CHEM</td>
-             <td>MATHS</td>
-             <td>SPORTS</td>
-     </tr>
-       <tr> 
-        <td>Wednesday</td>
-        <td>SCI</td>
-        <td>PHY</td>
-        <td>ENG</td>
-        <td>CHEM</td>
-        <td colspan="2">LIBRARY</td>
-       </tr> 
-    <tr>
-        <td>Thusday</tb>
-        <td>PHY</tb>
-        <td>ENG</tb>
-        <td>CHEM</tb>
-        <td>CHEM</tb>
-        <td colspan="3">LIBRARY</td>
-        </tr>
-        <tr> 
-            <td>Friday</td>
-            <td colspan="3">LAB</td>
-            <td>MATHS</td>
-            <td>CHEM</td>
-            <td>ENG</td>
-            <td>PHY</td>
-        </tr>
-        <tr>
-            <td>Saturday</td>
-            <td>ENG</td>
-            <td>CHEM</td>
-            <td>MATHS</td>
-            <td colspan="3">SEMINAR</td>
-            <td>SPORTS</td>
-        </tr>
-    </table>
+    <ol>
+        <li>soft engineers</li>
+        <ul>
+            <li>java full stack</li>
+            <ol>
+                <li>sql</li>
+                <li>java</li>
+                <li>webtech</li>
+                <li>j2ee</li>
+            </ol>
+
+            <li>mern stack</li>
+            <ol>
+                <li>mern1</li>
+                <li>mern2</li>
+            </ol>
+
+            <li>mean stack</li>
+            <ol>
+                <li>mean1</li>
+                <li>mean2</li>
+            </ol>
+        </ul>
+
+        <li>mechanical engineer</li>
+        <ul>
+            <li>quality engineer</li>
+            <ol>
+                <li>analyst</li>
+                <li>quality assurance</li>
+            </ol>
+
+            <li>design engineer</li>
+            <ol>
+                <li>design1</li>
+                <li>design2</li>
+                <li>design3</li>
+            </ol>
+        </ul>
+
+        <li>civil engineers</li>
+        <ul>
+            <li>infrastructure engineer</li>
+            <ol>
+                <li>infrastructure1</li>
+                <li>infrastructure2</li>
+            </ol>
+
+            <li>design engineer</li>
+            <ol>
+                <li>design1</li>
+                <li>design2</li>
+            </ol>
+        </ul>
+    </ol>
+
 </body>
 </html>
