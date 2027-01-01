@@ -1,0 +1,92 @@
+
+.cardc1 {
+    background-color: #ffcdd2;
+    border-top-color: #e53935;
+    border-left-color: #3949ab;
+    border-right-color: #fbc02d;
+    border-bottom-color: #43a047;
+}
+
+#a {
+    background-color: #bbdefb;
+    border-radius: 40px;
+    border-top-color: #e91e63;
+    border-left-color: #1565c0;
+    border-right-color: #ff9800;
+    border-bottom-color: #00897b;
+}
+
+.cardc3 {
+    background-color: #dcedc8;
+    border-radius: 30%;
+    border-top-color: #7b1fa2;
+    border-left-color: #0288d1;
+    border-right-color: #f57c00;
+    border-bottom-color: #388e3c;
+}
+
+.cardc4 {
+    background-color: #e1bee7;
+    border-radius: 100px;
+    border-top-color: #ad1457;
+    border-left-color: #283593;
+    border-right-color: #f9a825;
+    border-bottom-color: #2e7d32;
+}
+
+.cardc5 {
+    background-color: #b2dfdb;
+    border-top-right-radius: 35%;
+    border-top-color: #d81b60;
+    border-left-color: #3949ab;
+    border-right-color: #fb8c00;
+    border-bottom-color: #00897b;
+}
+
+.cardc6 {
+    background-color: #ffe0b2;
+    border-top-right-radius: 40%;
+    border-bottom-left-radius: 60%;
+    border-top-color: #8e24aa;
+    border-left-color: #1e88e5;
+    border-right-color: #f4511e;
+    border-bottom-color: #43a047;
+}
+
+.cardc7 {
+    background-color: #c5cae9;
+    border-radius: 50%;
+    border-top-color: #c62828;
+    border-left-color: #1565c0;
+    border-right-color: #f9a825;
+    border-bottom-color: #2e7d32;
+}
+
+.cardc8 {
+    background-color: #f8bbd0;
+    border-top-left-radius: 60%;
+    border-top-right-radius: 60%;
+    border-top-color: #6a1b9a;
+    border-left-color: #0277bd;
+    border-right-color: #ef6c00;
+    border-bottom-color: #388e3c;
+}
+
+.cardc9 {
+    background-color: #b3e5fc;
+    border-width: 33px;
+    border-top-color: #d32f2f;
+    border-left-color: #303f9f;
+    border-right-color: #fbc02d;
+    border-bottom-color: #388e3c;
+}
+
+.cardc10 {
+    background-color: #d7ccc8;
+    border: 25px solid;
+    border-top-color: #c62828;
+    border-right-color: #f9a825;
+    border-bottom-color: #2e7d32;
+    border-left-color: #1565c0;
+    border-radius: 35px;
+}
