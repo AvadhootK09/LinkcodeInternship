@@ -4,11 +4,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Time Table</title>
+
+    <style>
+        body {
+            background-color: #eaf2f8;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #253858;
+            margin-top: 30px;
+            letter-spacing: 2px;
+        }
+
+        table {
+            width: 95%;
+            height: 400px;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        td {
+            border: 1px solid #526779;
+            height: 45px;
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        tr:first-child {
+            background-color: #344e75;
+            color: white;
+            font-weight: bold;
+        }
+
+        td:first-child {
+            background-color: #d5e4f0;
+            font-weight: bold;
+            color: #253858;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf4fa;
+        }
+
+        td[rowspan] {
+            background-color: #f6d78b;
+            font-weight: bold;
+            color: #654b13;
+        }
+
+        td[colspan] {
+            background-color: #c9e8df;
+            font-weight: bold;
+            color: #205b4a;
+        }
+    </style>
 </head>
 <body>
 
-    <h1>Engineering Requirnments</h1>
+    <h1>TIME TABLE</h1>
+
+    <table border="1px Solid">
+        <tr>
+            <td>Day/Period</td>
+            <td>I-9:30 to 10:20</td>
+            <td>II-10.20 to 11:10</td>
+            <td>III-11:10 to 12</td>
+            <td>IV-12:00 to 12:50</td>
+            <td>V-1:40 to 2:30</td>
+            <td>VI-2:30 to 3:20</td>
+            <td>VII-3:20 to 4:10</td>
+            <td>VIII-4:10 to 5:00</td>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Eng</td>
+            <td>Math</td>
+            <td>Che</td>
+            <td rowspan="6">LUNCH</td>
+            <td colspan="3">LAB</td>
+            <td>Phy</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td colspan="3">LAB</td>
+            <td>Eng</td>
+            <td>Chem</td>
+            <td>Mat</td>
+            <td>SPORTS</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>Mat</td>
+            <td>Phy</td>
+            <td>Eng</td>
+            <td>Che</td>
+            <td colspan="3">LIBRARY</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Phy</td>
+            <td>Eng</td>
+            <td>Che</td>
+            <td colspan="3">LAB</td>
+            <td>Mat</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td colspan="3">LAB</td>
+            <td>Mat</td>
+            <td>Che</td>
+            <td>Eng</td>
+            <td>Phy</td>
+        </tr>
+
+        <tr>
+            <td>Saturday</td>
+            <td>Eng</td>
+            <td>Che</td>
+            <td>Mat</td>
+            <td colspan="3">SEMINAR</td>
+            <td>SPORTS</td>
+        </tr>
+    </table>
+
+</body>
+</html>
 
         
 
@@ -19,5 +149,3 @@
 
 
 
-</body>
-</html>
