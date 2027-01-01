@@ -1,0 +1,19 @@
+
+.box {
+    height: 300px;
+    width: 220px;
+    border: 1px solid #37474f;
+    display: inline-block;
+    background-color: #dce6f1;
+    background-size: cover;
+    background-position: center;
+}
+
+#box2, #box4, #box6, #box8,
+#box18, #box20, #box22, #box24 {
+    background-image: url("https://images.unsplash.com/photo-1500534623283-312aade485b7?w=500");
+}
+
+#box9, #box11, #box13, #box15 {
+    background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500");
+}
