@@ -1,0 +1,17 @@
+
+.conic {
+    height: 600px;
+    width: 600px;
+    border: 1px solid;
+    border-radius: 50%;
+    background-image: conic-gradient(
+        #ff6b6b 0deg 45deg,
+        #feca57 45deg 90deg,
+        #48dbfb 90deg 135deg,
+        #1dd1a1 135deg 180deg,
+        #5f27cd 180deg 225deg,
+        #ff9ff3 225deg 270deg,
+        #54a0ff 270deg 315deg,
+        #576574 315deg 360deg
+    );
+}
